@@ -5,21 +5,21 @@
 class Wtfc < Formula
   desc "Schema-driven changelog tool with TUI, CLI, and MCP server"
   homepage "https://github.com/jhuggett/wtfc"
-  version "0.1.0"
+  version "0.2.0"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/jhuggett/wtfc/releases/download/v0.1.0/wtfc_0.1.0_darwin_amd64.tar.gz"
-      sha256 "9780ccc63c895a0596b9befd5a8ac7e18808effc5e09ca2e09a45a010f6a9fca"
+      url "https://github.com/jhuggett/wtfc/releases/download/v0.2.0/wtfc_0.2.0_darwin_amd64.tar.gz"
+      sha256 "021df30c7f1e7553d828b512d7c2cfd3280fb798015581206666097115e7c9ba"
 
       define_method(:install) do
         bin.install "wtfc"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/jhuggett/wtfc/releases/download/v0.1.0/wtfc_0.1.0_darwin_arm64.tar.gz"
-      sha256 "e5cc61927958996e3dc258a6b0c00020316a86dc31bfcce00d3c596d1bf764b0"
+      url "https://github.com/jhuggett/wtfc/releases/download/v0.2.0/wtfc_0.2.0_darwin_arm64.tar.gz"
+      sha256 "fc05cb682dcb6cc214c33896b2e704bce791528b2b7bf6bb51dc9e31e7965c56"
 
       define_method(:install) do
         bin.install "wtfc"
@@ -29,15 +29,15 @@ class Wtfc < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/jhuggett/wtfc/releases/download/v0.1.0/wtfc_0.1.0_linux_amd64.tar.gz"
-      sha256 "8fcfca694d341200559174bdfba3c23aa9eb2c3969dea7c8db7505938cec25b4"
+      url "https://github.com/jhuggett/wtfc/releases/download/v0.2.0/wtfc_0.2.0_linux_amd64.tar.gz"
+      sha256 "efe81cc0f04a386f276ad85b7390d1e970243d40cb13387141223d0ffa2cf315"
       define_method(:install) do
         bin.install "wtfc"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/jhuggett/wtfc/releases/download/v0.1.0/wtfc_0.1.0_linux_arm64.tar.gz"
-      sha256 "b42cd6a22b54d968182a374ad9bc96926c9436c5f5ad5685c7b741c914f18524"
+      url "https://github.com/jhuggett/wtfc/releases/download/v0.2.0/wtfc_0.2.0_linux_arm64.tar.gz"
+      sha256 "7b8c2e28d1a3cef29f107dab9daa0d7a611f879988ec44afb49961e08cf272e4"
       define_method(:install) do
         bin.install "wtfc"
       end
